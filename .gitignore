@@ -11,3 +11,8 @@ package-lock.json
 .DS_Store
 .localized
 Thumbs.db
+# env
+.env
+.env.*
+!.env.example
+AUDIT_LOG.md
